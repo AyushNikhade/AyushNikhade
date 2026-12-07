@@ -5,7 +5,7 @@
 I'm a Software Development Engineer at **UPTIQ.ai**, passionate about building scalable web applications, backend systems, and practical software solutions.
 
 - **Portfolio:** [ayushnikhade.dev](https://www.ayushnikhade.dev/)
-- **Location:** Nagpur, Maharashtra, India
+- **Location:** Pune, Maharashtra, India
 - **Education:** B.Tech in Computer Science, Walchand College of Engineering, Sangli (2022–2026)
 - **Email:** [ayushnikhade888@gmail.com](mailto:ayushnikhade888@gmail.com)
 - **LinkedIn:** [Ayush Nikhade](https://www.linkedin.com/in/ayushnikhade04/)
